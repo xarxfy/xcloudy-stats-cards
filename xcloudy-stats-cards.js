@@ -4,7 +4,7 @@
  * https://github.com/xarxfy/xcloudy-stats-cards
  */
 (() => {
-  const VERSION = "0.1.0";
+  const VERSION = "0.1.1";
   if (customElements.get("xstats-card")) return;
 
   // ------------------------------------------------------------------ helpers
