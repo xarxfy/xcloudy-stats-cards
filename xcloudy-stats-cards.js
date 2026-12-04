@@ -1,5 +1,5 @@
 /*!
- * xStats Cards – clean monitoring cards for Home Assistant.
+ * xCloudy Stats Cards – clean monitoring cards for Home Assistant.
  * Cards: xstats-card, xstats-row, xstats-list, xstats-status
  * https://github.com/xarxfy/xcloudy-stats-cards
  */
@@ -328,10 +328,10 @@
       window.customCards.push({ type, name, description, preview: true, documentationURL: "https://github.com/xarxfy/xcloudy-stats-cards" });
     }
   };
-  reg("xstats-card", "xStats Value", "One value, large and clean, with an optional status dot.");
-  reg("xstats-row", "xStats Row", "Several values side by side.");
-  reg("xstats-list", "xStats List", "Several values as a clean list.");
-  reg("xstats-status", "xStats Status", "A status dot with the name and state.");
+  reg("xstats-card", "xCloudy Stats – Value", "One value, large and clean, with an optional status dot.");
+  reg("xstats-row", "xCloudy Stats – Row", "Several values side by side.");
+  reg("xstats-list", "xCloudy Stats – List", "Several values as a clean list.");
+  reg("xstats-status", "xCloudy Stats – Status", "A status dot with the name and state.");
 
-  console.info(`%c xStats Cards %c ${VERSION} `, "background:#007aff;color:#fff;border-radius:4px 0 0 4px;padding:2px 6px", "background:#e5e5ea;color:#000;border-radius:0 4px 4px 0;padding:2px 6px");
+  console.info(`%c xCloudy Stats Cards %c ${VERSION} `, "background:#007aff;color:#fff;border-radius:4px 0 0 4px;padding:2px 6px", "background:#e5e5ea;color:#000;border-radius:0 4px 4px 0;padding:2px 6px");
 })();

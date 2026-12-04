@@ -1,12 +1,16 @@
-# xStats Cards for Home Assistant
+<p align="center">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/logo.png" width="96" alt="xCloudy Stats Cards logo">
+</p>
+
+# xCloudy Stats Cards for Home Assistant
 
 **English** · [Deutsch](README.de.md)
 
 Clean cards for monitoring values: just the number, its label and a small status dot. No gauges, no charts, no clutter. Made for server and homelab dashboards (CPU, RAM, disk, temperature, uptime, up/down status), but they work with any entity.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-light.png" width="49%" alt="xStats Cards, light theme">
-  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-dark.png" width="49%" alt="xStats Cards, dark theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-light.png" width="49%" alt="xCloudy Stats Cards, light theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-dark.png" width="49%" alt="xCloudy Stats Cards, dark theme">
 </p>
 
 ## Cards
@@ -33,11 +37,11 @@ The value always stays neutral. Only a small dot changes color:
 ### HACS
 
 1. HACS → ⋮ → **Custom repositories** → `https://github.com/xarxfy/xcloudy-stats-cards`, type **Dashboard**.
-2. Install **xStats Cards** and reload the browser (Ctrl+F5).
+2. Install **xCloudy Stats Cards** and reload the browser (Ctrl+F5).
 
 ### Manual
 
-Copy `xstats-cards.js` to `/config/www/`, then add it under **Settings → Dashboards → ⋮ → Resources** as `/local/xstats-cards.js` (type *JavaScript module*).
+Copy `xcloudy-stats-cards.js` to `/config/www/`, then add it under **Settings → Dashboards → ⋮ → Resources** as `/local/xcloudy-stats-cards.js` (type *JavaScript module*).
 
 ## Configuration
 
