@@ -5,8 +5,8 @@
 Clean cards for monitoring values: just the number, its label and a small status dot. No gauges, no charts, no clutter. Made for server and homelab dashboards (CPU, RAM, disk, temperature, uptime, up/down status), but they work with any entity.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xarxfy/xstats-cards/main/docs/images/demo-light.png" width="49%" alt="xStats Cards, light theme">
-  <img src="https://raw.githubusercontent.com/xarxfy/xstats-cards/main/docs/images/demo-dark.png" width="49%" alt="xStats Cards, dark theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-light.png" width="49%" alt="xStats Cards, light theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-dark.png" width="49%" alt="xStats Cards, dark theme">
 </p>
 
 ## Cards
@@ -32,7 +32,7 @@ The value always stays neutral. Only a small dot changes color:
 
 ### HACS
 
-1. HACS → ⋮ → **Custom repositories** → `https://github.com/xarxfy/xstats-cards`, type **Dashboard**.
+1. HACS → ⋮ → **Custom repositories** → `https://github.com/xarxfy/xcloudy-stats-cards`, type **Dashboard**.
 2. Install **xStats Cards** and reload the browser (Ctrl+F5).
 
 ### Manual

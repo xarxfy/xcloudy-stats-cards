@@ -5,8 +5,8 @@
 Aufgeräumte Karten für Monitoring-Werte: nur die Zahl, ihr Name und ein kleiner Status-Punkt. Keine Gauges, keine Diagramme. Gedacht für Server- und Homelab-Dashboards (CPU, RAM, Platte, Temperatur, Uptime, Online/Offline), funktioniert aber mit jeder Entität.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xarxfy/xstats-cards/main/docs/images/demo-light.png" width="49%" alt="xStats Cards, helles Theme">
-  <img src="https://raw.githubusercontent.com/xarxfy/xstats-cards/main/docs/images/demo-dark.png" width="49%" alt="xStats Cards, dunkles Theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-light.png" width="49%" alt="xStats Cards, helles Theme">
+  <img src="https://raw.githubusercontent.com/xarxfy/xcloudy-stats-cards/main/docs/images/demo-dark.png" width="49%" alt="xStats Cards, dunkles Theme">
 </p>
 
 ## Karten
@@ -32,7 +32,7 @@ Der Wert bleibt immer neutral. Nur ein kleiner Punkt ändert die Farbe:
 
 ### HACS
 
-1. HACS → ⋮ → **Benutzerdefinierte Repositories** → `https://github.com/xarxfy/xstats-cards`, Typ **Dashboard**.
+1. HACS → ⋮ → **Benutzerdefinierte Repositories** → `https://github.com/xarxfy/xcloudy-stats-cards`, Typ **Dashboard**.
 2. **xStats Cards** installieren und den Browser neu laden (Strg+F5).
 
 ### Manuell

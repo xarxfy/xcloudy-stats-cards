@@ -1,7 +1,7 @@
 /*!
  * xStats Cards – clean monitoring cards for Home Assistant.
  * Cards: xstats-card, xstats-row, xstats-list, xstats-status
- * https://github.com/xarxfy/xstats-cards
+ * https://github.com/xarxfy/xcloudy-stats-cards
  */
 (() => {
   const VERSION = "0.1.0";
@@ -325,7 +325,7 @@
   window.customCards = window.customCards || [];
   const reg = (type, name, description) => {
     if (!window.customCards.some((c) => c.type === type)) {
-      window.customCards.push({ type, name, description, preview: true, documentationURL: "https://github.com/xarxfy/xstats-cards" });
+      window.customCards.push({ type, name, description, preview: true, documentationURL: "https://github.com/xarxfy/xcloudy-stats-cards" });
     }
   };
   reg("xstats-card", "xStats Value", "One value, large and clean, with an optional status dot.");
